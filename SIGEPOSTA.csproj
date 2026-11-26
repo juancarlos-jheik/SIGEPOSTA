@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Aplicación de escritorio Windows Forms sobre .NET Framework (C#).
+       Se usa 4.8 porque ya viene instalado en Windows 10/11 y es compatible con el código escrito para 4.5. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>SIGEPOSTA</RootNamespace>
+    <AssemblyName>SIGEPOSTA</AssemblyName>
+    <StartupObject>SIGEPOSTA.Presentacion.Program</StartupObject>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- El script SQL viaja dentro del .exe: la app crea la base de datos sola la primera vez -->
+    <EmbeddedResource Include="Database\SIGEPOSTA.sql" LogicalName="SIGEPOSTA.sql" />
+  </ItemGroup>
+
+</Project>
